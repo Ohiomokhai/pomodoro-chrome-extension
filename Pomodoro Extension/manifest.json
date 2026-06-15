@@ -1,0 +1,22 @@
+{
+    "name": "Pomodoro",
+    "version": "1.0",
+    "description": "A Pomodoro technique timer with notification.",
+    "manifest_version": 3,
+    "permissions": ["alarms", "notifications", "tabs"],
+    "background": {
+        "service_worker": "content.js"
+     },
+    "action":{
+       "default_popup": "content.html",
+       "default_icon": "images/pomodoro.png"
+    },
+    "icons": {
+        "16": "images/pomodoro.png",
+        "48": "images/pomodoro.png",
+        "128": "images/pomodoro.png"
+    },
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self';"
+    }
+} 

@@ -1,0 +1,126 @@
+html{
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+  }  
+
+h1{
+    font-family:'Courier New', Courier, monospace;
+    font-size: 45px;
+    color:black;
+    padding-top: 20px;
+
+}
+
+img{
+    width: 8%;
+    height: 7%;
+    top: 27%;
+    margin-bottom: -12px;
+}
+
+.head{
+    background-color: white;
+    margin-bottom: 50px;
+    margin-left: 200px;
+    margin-right: 200px;
+    border-radius: 40px;
+    padding-bottom: 10px;
+
+
+}
+.timer {
+    position: absolute;
+    margin-top: 30px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    text-align: center;
+}
+
+.start{
+    font-size: 14px;
+    padding: 4px;
+    border-radius: 10px;
+    border: 1px solid;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 22px;
+    height: 55px;
+    text-transform: uppercase;
+    width: 200px;
+    background-color: white;
+    border-width: initial;
+    margin: 20px 0px 0px;
+}
+
+.End{
+    font-size: 14px;
+    padding: 4px;
+    margin: 4px;
+    border-radius: 10px;
+    font-weight:700;
+    border: 1px solid;
+    cursor: pointer;
+    font-size: 22px;
+    height: 55px;
+    text-transform: uppercase;
+    width: 200px;
+    background-color: white;
+    border-width: initial;
+    margin: 20px 0px 0px;
+}
+
+.clock {
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-size: 15rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: arial, sans-serif;
+  }
+
+.statusButton {
+    font-size: 30px;
+    height: 50px;
+    cursor: pointer;
+    font-weight: 300;
+    color: #fff;
+    border: 1px solid transparent;
+    border-color: #fff;
+    margin: 0px;
+    border-radius: 4px;
+    padding: 2px 12px;
+    background: none;
+} 
+
+.End:hover{
+    background: rgba(130, 2, 2, 0.511)
+}
+
+.start:hover{
+    background-color: rgba(26, 183, 26, 0.594);
+}
+
+.time{
+    color: rgba(0, 0, 0, 0.847);
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: gray;
+    text-align: center;
+    padding: 100px;
+    color: rgba(241, 232, 232, 0.468)
+}
+
+h4{
+color: rgba(60, 60, 172, 0.721)
+}
